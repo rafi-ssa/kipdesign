@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi - KIP Kuliah 1440</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { width: 1440px; height: 840px; margin: 0 auto; background: linear-gradient(180deg, #F5F3FF 0%, #FFFFFF 100%); }
+        nav { width: 100%; height: 90px; display: flex; align-items: center; justify-content: space-between; padding: 0 100px; }
+        .nav-links { display: flex; gap: 48px; list-style: none; }
+        .nav-links a { text-decoration: none; color: #4B5563; font-weight: 600; font-size: 16px; }
+        .nav-links a.active { color: #6D28D9; }
+        .container { padding: 40px 100px; }
+        .header { text-align: center; margin-bottom: 60px; }
+        .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+        .card { background: white; padding: 40px; border-radius: 32px; border: 1px solid #F3F4F6; transition: 0.3s; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 30px 60px -12px rgba(109, 40, 217, 0.12); }
+        .num { font-size: 40px; font-weight: 800; color: #EDE9FE; margin-bottom: 15px; display: block; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="informasi.html" class="active">Informasi</a></li>
+            <li><a href="bantuan.html">Bantuan</a></li>
+        </ul>
+        <a href="daftar.html" style="padding: 12px 28px; background: #6D28D9; color: white; border-radius: 50px; text-decoration: none; font-weight: 700;">Daftar Sekarang</a>
+    </nav>
+    <div class="container">
+        <div class="header">
+            <h1 style="font-size: 44px; font-weight: 800;">Persyaratan & Manfaat</h1>
+        </div>
+        <div class="info-grid">
+            <div class="card"><span class="num">01</span><h3>Ekonomi</h3><p style="margin-top:10px; color:#6B7280;">Kepemilikan program bantuan nasional (KIP Sekolah, PKH, atau KKS).</p></div>
+            <div class="card"><span class="num">02</span><h3>Akademik</h3><p style="margin-top:10px; color:#6B7280;">Lulus seleksi penerimaan mahasiswa baru di PTN atau PTS pada prodi terakreditasi.</p></div>
+            <div class="card"><span class="num">03</span><h3>Fasilitas</h3><p style="margin-top:10px; color:#6B7280;">Pembebasan UKT dan uang saku bulanan hingga Rp 1.400.000 per bulan.</p></div>
+        </div>
+    </div>
+</body>
+</html>
